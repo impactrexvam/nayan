@@ -60,7 +60,9 @@ $recent_incidents = $pdo->query("SELECT title, threat_level, status, created_at 
             <div class="w-2 h-2 rounded-full bg-cyan-500 animate-pulse"></div>
             Threat Frequency (7 Days)
         </h3>
-        <canvas id="threatChart" height="200"></canvas>
+        <div class="h-[250px] relative">
+            <canvas id="threatChart"></canvas>
+        </div>
     </div>
     
     <div class="glass-panel p-6">
@@ -68,7 +70,9 @@ $recent_incidents = $pdo->query("SELECT title, threat_level, status, created_at 
             <div class="w-2 h-2 rounded-full bg-purple-500 animate-pulse"></div>
             Attack Vectors
         </h3>
-        <canvas id="vectorChart" height="200"></canvas>
+        <div class="h-[250px] relative">
+            <canvas id="vectorChart"></canvas>
+        </div>
     </div>
 </div>
 
